@@ -16,29 +16,45 @@ Retail businesses need to understand customer spending patterns during major sho
 - Apply the Central Limit Theorem (CLT).
 - Understand statistical patterns in customer spending.
 
-# Tools and Technologies
+# Project Structure
+
+Walmart-Confidence-Interval-and-CLT/
+│
+├── README.md
+│
+├── Dataset/
+│
+├── Python_Analysis/
+│   ├── 01_dataset_understanding.py
+│   ├── 02_customer_spending_analysis.py
+│   ├── 03_exploratory_data_analysis.py
+│   ├── 04_central_limit_theorem.py
+│   └── 05_confidence_interval_analysis.py
+│
+├── Business_Questions/
+│   └── business_questions.md
+│
+├── Business_Insights/
+│   └── key_findings.md
+│
+├── Recommendations/
+│   └── business_recommendations.md
+│
+└── Walmart_Confidence_Interval_and_CLT.pdf
+
+# Tools & Technologies
 
 - Python
 - Pandas
 - NumPy
-- Statistics
+- Matplotlib
+- SciPy
 - Google Colab
 
-# Key Concepts
+# Statistical Concepts
 
-- Data Analysis
-- Exploratory Data Analysis
-- Confidence Intervals
+- Exploratory Data Analysis (EDA)
 - Central Limit Theorem (CLT)
+- Confidence Interval Estimation
+- Customer Segmentation
 
-# Dataset
-
-Walmart Black Friday sales dataset containing more than 550,000 transactions.
-
-# Key Findings
-
-To be added after reviewing and validating the project results.
-
-# Business Recommendations
-
-To be added based on the final analysis findings.
