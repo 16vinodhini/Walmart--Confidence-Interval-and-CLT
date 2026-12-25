@@ -2,7 +2,9 @@
 
 # Project Overview
 
-This project analyzes Walmart Black Friday sales data using Python to understand customer purchasing behaviour and sales patterns.
+This project analyzes Walmart Black Friday sales data using Python to understand customer purchasing behaviour, spending patterns, and statistical trends.
+
+The analysis applies Exploratory Data Analysis (EDA), Central Limit Theorem (CLT), and Confidence Interval Estimation to understand customer spending behaviour.
 
 # Business Problem
 
@@ -21,7 +23,6 @@ Retail businesses need to understand customer spending patterns during major sho
 Walmart-Confidence-Interval-and-CLT/
 │
 ├── README.md
-│
 ├── Dataset/
 │
 ├── Python_Analysis/
@@ -30,9 +31,6 @@ Walmart-Confidence-Interval-and-CLT/
 │   ├── 03_exploratory_data_analysis.py
 │   ├── 04_central_limit_theorem.py
 │   └── 05_confidence_interval_analysis.py
-│
-├── Business_Questions/
-│   └── business_questions.md
 │
 ├── Business_Insights/
 │   └── key_findings.md
@@ -51,10 +49,41 @@ Walmart-Confidence-Interval-and-CLT/
 - SciPy
 - Google Colab
 
+# Key Analysis Performed
+
+1. Dataset understanding and data exploration.
+2. Customer spending analysis.
+3. Exploratory Data Analysis (EDA).
+4. Central Limit Theorem (CLT).
+5. Confidence Interval Analysis.
+
 # Statistical Concepts
 
-- Exploratory Data Analysis (EDA)
-- Central Limit Theorem (CLT)
+- Exploratory Data Analysis
+- Central Limit Theorem
 - Confidence Interval Estimation
-- Customer Segmentation
+- Customer Spending Analysis
 
+# Business Insights
+
+The project explores customer spending behaviour, purchase patterns, and statistical trends during Black Friday sales.
+
+Refer to the Business_Insights folder for detailed findings.
+
+# Business Recommendations
+
+The analysis can help businesses understand customer spending patterns and make informed decisions about sales planning, promotions, and customer targeting.
+
+Refer to the Recommendations folder for detailed recommendations.
+
+# Conclusion
+
+This project demonstrates the application of Python and statistical concepts to analyze retail sales data and understand customer purchasing behaviour.
+
+# Author
+
+Vinodhini C
+
+Data Science & Machine Learning Student
+
+"GitHub" (https://github.com/16vinodhini)
