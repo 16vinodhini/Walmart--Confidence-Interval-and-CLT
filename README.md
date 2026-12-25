@@ -80,6 +80,20 @@ Refer to the Recommendations folder for detailed recommendations.
 
 This project demonstrates the application of Python and statistical concepts to analyze retail sales data and understand customer purchasing behaviour.
 
+# AI-Assisted Analysis
+
+AI assistance was used as a supporting tool to understand statistical concepts, interpret analysis results, and improve business recommendations.
+
+The project explored AI-assisted understanding of:
+
+- Exploratory Data Analysis (EDA)
+- Central Limit Theorem (CLT)
+- Confidence Interval Estimation
+- Customer spending patterns
+- Business insights and recommendations
+
+Refer to the "AI_Analysis" folder for details about AI assistance and its limitations.
+
 # Author
 
 Vinodhini C
